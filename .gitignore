@@ -1,0 +1,6 @@
+# Raw and intermediate data (re-created by the scripts)
+data/
+*.rds
+*.tar
+logs/
+.snakemake/

@@ -1,0 +1,10 @@
+name: scrna
+channels: [conda-forge, bioconda]
+dependencies:
+  - r-base
+  - r-seurat
+  - r-harmony
+  - r-data.table
+  - r-ggplot2
+  - r-patchwork
+  - bioconductor-deseq2
