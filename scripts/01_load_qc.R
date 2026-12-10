@@ -49,8 +49,8 @@ md <- as.data.table(liver@meta.data, keep.rownames = "cell")
 md[, condition := factor(condition, c("healthy", "cirrhotic"))]
 
 qc <- md[, .(cells = .N,
-             median_genes = median(nFeature_RNA),
-             median_UMIs = median(nCount_RNA),
+             median_genes = as.numeric(median(nFeature_RNA)),
+             median_UMIs = as.numeric(median(nCount_RNA)),
              median_pct_mt = round(median(percent.mt), 1),
              pct_cells_mt_over_30 = round(100 * mean(percent.mt > 30), 1),
              pct_cells_genes_under_300 = round(100 * mean(nFeature_RNA < 300), 1)),
